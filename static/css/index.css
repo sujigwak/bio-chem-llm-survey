@@ -1,0 +1,570 @@
+/* Base Academic Bulma/Nerfies Aesthetic (inspired by os-agent-survey.github.io) */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Noto Sans', sans-serif;
+  color: #2b2f36;
+  background-color: #ffffff;
+  line-height: 1.65;
+}
+
+.title,
+.subtitle,
+.publication-title,
+.publication-authors,
+.publication-venue {
+  font-family: 'Google Sans', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  border-bottom: 1px solid #f0f2f5;
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(6px);
+  position: sticky;
+  top: 0;
+  z-index: 30;
+}
+
+.navbar-item,
+.navbar-link {
+  font-family: 'Google Sans', sans-serif;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #363636;
+}
+
+.navbar-item:hover,
+.navbar-link:hover {
+  color: #1e3a8a !important;
+  background-color: #f8fafc !important;
+}
+
+/* Hero & Emblem */
+.hero-emblem {
+  max-width: 150px;
+  margin: 0 auto 0.25rem;
+  display: block;
+}
+
+.hero-body {
+  padding-top: 2rem;
+  padding-bottom: 2.2rem;
+}
+
+.publication-title {
+  font-size: 2.35rem;
+  font-weight: 700;
+  line-height: 1.22;
+  color: #1f242d;
+  margin-bottom: 0.75rem !important;
+}
+
+.publication-venue {
+  color: #555e6b;
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 1.15rem;
+}
+
+.venue-badge {
+  display: inline-block;
+  background-color: #eef6f4;
+  color: #0d6e64;
+  border: 1px solid #cce6e0;
+  border-radius: 999px;
+  padding: 0.15rem 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-left: 0.35rem;
+  vertical-align: middle;
+}
+
+/* Authors & Color-Coded Affiliations */
+.publication-authors {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  margin-bottom: 0.55rem;
+}
+
+.publication-authors a {
+  color: #206bc4 !important;
+  text-decoration: none;
+}
+
+.publication-authors a:hover {
+  text-decoration: underline;
+}
+
+.author-block {
+  display: inline-block;
+  margin-right: 0.2rem;
+}
+
+.orcid-link {
+  font-size: 0.82em;
+  color: #a6ce39 !important;
+  margin-left: 2px;
+  vertical-align: super;
+}
+
+.affiliation-list {
+  font-size: 0.97rem;
+  line-height: 1.65;
+  color: #4a5568;
+  margin-top: 0.4rem;
+}
+
+.author-notes {
+  font-size: 0.92rem;
+  color: #555e6b;
+  margin-top: 0.55rem;
+}
+
+.corresp-emails {
+  font-size: 0.92rem;
+  margin-top: 0.3rem;
+}
+
+.aff-1 { color: #2e8b57; font-weight: 700; }
+.aff-2 { color: #007bff; font-weight: 700; }
+.aff-3 { color: #e67e22; font-weight: 700; }
+.aff-4 { color: #8e44ad; font-weight: 700; }
+.aff-eq { color: #e53935; font-weight: 700; }
+.aff-corr { color: #d84315; font-weight: 700; }
+
+/* Publication Link Pills */
+.publication-links {
+  margin-top: 1.15rem;
+}
+
+.link-block {
+  display: inline-block;
+  margin: 0.25rem 0.2rem;
+}
+
+.publication-links .button.is-dark {
+  background-color: #363636;
+  border-color: transparent;
+  color: #ffffff;
+  font-family: 'Google Sans', sans-serif;
+  font-weight: 500;
+  transition: background-color 0.18s ease, transform 0.15s ease, box-shadow 0.18s ease;
+}
+
+.publication-links .button.is-dark:hover {
+  background-color: #1e3a8a;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(30, 58, 138, 0.18);
+}
+
+/* Sections */
+.section {
+  padding: 2.6rem 1.5rem;
+}
+
+.section-alt {
+  background-color: #fafbfc;
+  border-top: 1px solid #f0f2f5;
+  border-bottom: 1px solid #f0f2f5;
+}
+
+.section-heading {
+  font-family: 'Google Sans', sans-serif;
+  font-weight: 700;
+  color: #1f242d;
+  margin-bottom: 1.35rem !important;
+}
+
+.survey-overview-text {
+  font-size: 1.07rem;
+  line-height: 1.75;
+  color: #2d333b;
+}
+
+/* Figure Cards & Lightbox */
+.figure-card {
+  background-color: #ffffff;
+  border: 1px solid #e6e9ef;
+  border-radius: 10px;
+  padding: 1rem 1.15rem 1.1rem;
+  margin: 1.35rem 0 1.65rem;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+
+.figure-zoomable {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  cursor: zoom-in;
+  transition: transform 0.18s ease;
+}
+
+.figure-zoomable:hover {
+  transform: scale(1.006);
+}
+
+.figure-caption {
+  font-size: 0.92rem;
+  color: #4f5866;
+  text-align: justify;
+  margin-top: 0.85rem;
+  line-height: 1.55;
+}
+
+.figure-caption strong {
+  color: #1f242d;
+}
+
+.figure-hint {
+  font-size: 0.78rem;
+  color: #8492a6;
+  text-align: right;
+  margin-top: 0.35rem;
+}
+
+.figure-lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background-color: rgba(15, 23, 42, 0.88);
+  padding: 2rem 1.25rem;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.figure-lightbox.is-active {
+  display: flex;
+}
+
+.figure-lightbox-content {
+  position: relative;
+  max-width: 1120px;
+  max-height: 90vh;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 1.25rem;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  overflow: auto;
+  text-align: center;
+}
+
+.figure-lightbox-content img {
+  max-width: 100%;
+  max-height: 74vh;
+  height: auto;
+  border-radius: 6px;
+}
+
+.figure-lightbox-caption {
+  margin-top: 0.85rem;
+  font-size: 0.93rem;
+  color: #374151;
+  text-align: justify;
+  line-height: 1.55;
+}
+
+.figure-lightbox-close {
+  position: fixed;
+  top: 1rem;
+  right: 1.35rem;
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  width: 2.5rem;
+  height: 2.5rem;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.figure-lightbox-close:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+/* Clean Academic Summary Cards */
+.survey-card {
+  background-color: #ffffff;
+  border: 1px solid #e6e9ef;
+  border-radius: 10px;
+  padding: 1.15rem 1.25rem;
+  height: 100%;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);
+}
+
+.survey-card-muted {
+  background-color: #fafbfc;
+}
+
+.survey-card-title {
+  font-family: 'Google Sans', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1f242d;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.survey-card p,
+.survey-card ul {
+  font-size: 0.93rem;
+  color: #444d59;
+  line-height: 1.6;
+}
+
+.survey-card ul {
+  margin-left: 1.1rem;
+  margin-top: 0.35rem;
+}
+
+.survey-card li + li {
+  margin-top: 0.35rem;
+}
+
+.pill-tag {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 0.12rem 0.55rem;
+  border-radius: 999px;
+  background-color: #f1f5f9;
+  color: #334155;
+  border: 1px solid #e2e8f0;
+  margin: 0.12rem 0.15rem 0.12rem 0;
+}
+
+/* Interactive Table 1 Toolbar & Table */
+.table-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.filter-btn {
+  border: 1px solid #d5dbe3;
+  background-color: #ffffff;
+  color: #363636;
+  border-radius: 999px;
+  padding: 0.35rem 0.85rem;
+  font-family: 'Google Sans', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.filter-btn:hover {
+  border-color: #363636;
+  background-color: #f8fafc;
+}
+
+.filter-btn.is-active {
+  background-color: #363636;
+  border-color: #363636;
+  color: #ffffff;
+}
+
+.table-search-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.table-search-input {
+  border: 1px solid #d5dbe3;
+  border-radius: 999px;
+  padding: 0.38rem 0.9rem;
+  font-size: 0.88rem;
+  min-width: 220px;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.table-search-input:focus {
+  border-color: #206bc4;
+}
+
+.table-count-badge {
+  font-size: 0.83rem;
+  color: #555e6b;
+  font-weight: 600;
+}
+
+.table-scroll-box {
+  background-color: #ffffff;
+  border: 1px solid #e6e9ef;
+  border-radius: 10px;
+  overflow-x: auto;
+  box-shadow: 0 1px 6px rgba(15, 23, 42, 0.03);
+}
+
+.model-table {
+  width: 100%;
+  margin-bottom: 0 !important;
+  font-size: 0.91rem;
+}
+
+.model-table thead th {
+  background-color: #f4f6f9;
+  color: #1f242d;
+  font-family: 'Google Sans', sans-serif;
+  font-weight: 700;
+  border-bottom: 2px solid #dfe4ec;
+  white-space: nowrap;
+}
+
+.model-table tbody td {
+  vertical-align: middle;
+  border-color: #eef1f6;
+}
+
+.cat-badge {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 0.15rem 0.55rem;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.cat-specific {
+  background-color: #eef6f4;
+  color: #0d6e64;
+  border: 1px solid #cce6e0;
+}
+
+.cat-multimodal {
+  background-color: #eff6ff;
+  color: #1e40af;
+  border: 1px solid #dbeafe;
+}
+
+.table-footnotes {
+  font-size: 0.84rem;
+  color: #5a6473;
+  margin-top: 0.65rem;
+  line-height: 1.55;
+}
+
+/* BibTeX Citation Box */
+.bibtex-box {
+  position: relative;
+}
+
+.bibtex-box pre {
+  background-color: #f6f8fa;
+  border: 1px solid #e1e4e8;
+  border-radius: 8px;
+  padding: 1.15rem 1.25rem;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  overflow-x: auto;
+  color: #24292e;
+}
+
+.bibtex-box code {
+  font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace;
+  background: transparent;
+  padding: 0;
+  color: inherit;
+}
+
+.copy-bibtex-btn {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.65rem;
+  background-color: #ffffff;
+  color: #363636;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  padding: 0.28rem 0.65rem;
+  font-family: 'Google Sans', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.copy-bibtex-btn:hover {
+  background-color: #f3f4f6;
+  border-color: #9ca3af;
+}
+
+.copy-bibtex-btn.is-copied {
+  background-color: #ecfdf5;
+  border-color: #10b981;
+  color: #047857;
+}
+
+/* Footer */
+.footer {
+  background-color: #fafafa;
+  border-top: 1px solid #eef0f3;
+  padding: 2.5rem 1.5rem 3rem;
+}
+
+.footer .icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 999px;
+  background-color: #363636;
+  color: #ffffff;
+  font-size: 1.1rem;
+  margin: 0 0.45rem;
+  transition: background-color 0.18s ease, transform 0.15s ease;
+}
+
+.footer .icon-link:hover {
+  background-color: #1e3a8a;
+  transform: translateY(-1px);
+  color: #ffffff;
+}
+
+.footer-note {
+  font-size: 0.9rem;
+  color: #555e6b;
+  line-height: 1.65;
+}
+
+@media screen and (max-width: 768px) {
+  .publication-title {
+    font-size: 1.75rem;
+  }
+
+  .publication-authors {
+    font-size: 1.02rem;
+  }
+
+  .hero-emblem {
+    max-width: 120px;
+  }
+
+  .table-search-input {
+    width: 100%;
+  }
+}

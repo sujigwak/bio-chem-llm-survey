@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="Bio &amp; Chem LLM Survey Emblem">
+  <defs>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a" />
+      <stop offset="50%" stop-color="#0d9488" />
+      <stop offset="100%" stop-color="#2e8b57" />
+    </linearGradient>
+    <linearGradient id="dnaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d9488" />
+      <stop offset="100%" stop-color="#2e8b57" />
+    </linearGradient>
+  </defs>
+
+  <!-- Crisp circular academic badge -->
+  <circle cx="110" cy="110" r="102" fill="#ffffff" stroke="url(#ringGrad)" stroke-width="4.5" />
+  <circle cx="110" cy="110" r="93" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5" />
+
+  <!-- Subtle neural network connections bridging DNA (left) and Benzene ring (right) -->
+  <g stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.85">
+    <line x1="78" y1="72" x2="110" y2="62" />
+    <line x1="78" y1="110" x2="110" y2="110" />
+    <line x1="78" y1="148" x2="110" y2="158" />
+    <line x1="110" y1="62" x2="148" y2="85" />
+    <line x1="110" y1="110" x2="132" y2="110" />
+    <line x1="110" y1="158" x2="148" y2="135" />
+  </g>
+
+  <!-- Left: DNA Double Helix (Biology) -->
+  <g fill="none" stroke-linecap="round">
+    <!-- Base pair rungs -->
+    <line x1="56" y1="68" x2="80" y2="68" stroke="#0d9488" stroke-width="2.2" opacity="0.7" />
+    <line x1="59" y1="86" x2="77" y2="86" stroke="#2e8b57" stroke-width="2.2" opacity="0.7" />
+    <line x1="59" y1="110" x2="77" y2="110" stroke="#0d9488" stroke-width="2.2" opacity="0.7" />
+    <line x1="59" y1="134" x2="77" y2="134" stroke="#2e8b57" stroke-width="2.2" opacity="0.7" />
+    <line x1="56" y1="152" x2="80" y2="152" stroke="#0d9488" stroke-width="2.2" opacity="0.7" />
+
+    <!-- Helix strands -->
+    <path d="M54 56 C54 78, 82 82, 82 110 C82 138, 54 142, 54 164" stroke="#0d9488" stroke-width="4" />
+    <path d="M82 56 C82 78, 54 82, 54 110 C54 138, 82 142, 82 164" stroke="#2e8b57" stroke-width="4" />
+  </g>
+
+  <!-- Center: Neural / LLM Hidden Layer Nodes -->
+  <g>
+    <circle cx="110" cy="62" r="5.5" fill="#1e3a8a" stroke="#ffffff" stroke-width="1.5" />
+    <circle cx="110" cy="110" r="7" fill="#0d9488" stroke="#ffffff" stroke-width="1.8" />
+    <circle cx="110" cy="158" r="5.5" fill="#2e8b57" stroke="#ffffff" stroke-width="1.5" />
+  </g>
+
+  <!-- Right: Aromatic Benzene Ring / Molecular Graph (Chemistry) -->
+  <g transform="translate(154, 110)">
+    <!-- Outer hexagon -->
+    <polygon points="0,-32 27.7,-16 27.7,16 0,32 -27.7,16 -27.7,-16"
+             fill="#ffffff" fill-opacity="0.9" stroke="#1e3a8a" stroke-width="3.6" stroke-linejoin="round" />
+    <!-- Inner aromatic circle -->
+    <circle cx="0" cy="0" r="15" fill="none" stroke="#0d9488" stroke-width="2.2" stroke-dasharray="6 3" />
+    <!-- Substituent bond -->
+    <line x1="0" y1="-32" x2="0" y2="-45" stroke="#1e3a8a" stroke-width="3" stroke-linecap="round" />
+    <circle cx="0" cy="-47" r="4.5" fill="#0d9488" stroke="#ffffff" stroke-width="1.2" />
+    <!-- Vertex atom nodes -->
+    <circle cx="0" cy="-32" r="3.6" fill="#1e3a8a" />
+    <circle cx="27.7" cy="-16" r="3.6" fill="#1e3a8a" />
+    <circle cx="27.7" cy="16" r="3.6" fill="#1e3a8a" />
+    <circle cx="0" cy="32" r="3.6" fill="#1e3a8a" />
+    <circle cx="-27.7" cy="16" r="3.6" fill="#1e3a8a" />
+    <circle cx="-27.7" cy="-16" r="3.6" fill="#1e3a8a" />
+  </g>
+
+  <!-- Bottom subtle label -->
+  <text x="110" y="191" text-anchor="middle" font-family="'Google Sans', 'Noto Sans', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#1e3a8a">BIO · CHEM · LLM</text>
+</svg>
